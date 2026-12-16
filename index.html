@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Inglés Básico · The other day I…</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#1d1b3a;--v:#6c3bff;--p:#e6155f;--c:#0087b3;--g:#0c8f4e;--o:#d9480f;--y:#ffb400;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:400 clamp(17px,2.2vw,19px)/1.6 Poppins,system-ui,"Segoe UI",Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:16px}
+.hero{background:linear-gradient(120deg,var(--v),var(--p) 60%,var(--o));color:#fff;border-radius:28px;padding:28px 20px;text-align:center}
+.hero h1{margin:0;font-size:clamp(30px,6vw,50px);line-height:1.15;font-weight:800}
+.hero p{margin:8px 0}
+.pill{display:inline-block;background:#fff;color:var(--ink);border-radius:999px;padding:4px 14px;margin:4px;font-size:.85em;font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}
+nav a{text-decoration:none;color:var(--ink);border:2px solid var(--y);background:#fff4d6;border-radius:999px;padding:4px 12px;font-size:.8em;font-weight:600}
+.card{border:3px solid var(--col);border-radius:26px;padding:20px;margin:24px 0;box-shadow:0 8px 0 var(--col);background:#fff}
+h2{margin:0 0 10px;font-size:clamp(22px,4vw,30px);color:var(--col);display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+h2 .n{background:var(--col);color:#fff;border-radius:50%;width:42px;height:42px;display:grid;place-items:center;font-size:.85em}
+h2 em{margin-left:auto;font:600 .5em Poppins,sans-serif;background:#fff4d6;color:var(--ink);border-radius:999px;padding:3px 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gc{border:2px solid var(--col);border-radius:18px;padding:12px;text-align:center;cursor:pointer}
+.gc .em{font-size:2em}.gc b{display:block;font-size:1.15em}.gc small{color:#5b5a7a;display:block}
+.say{cursor:pointer}.say:after{content:" 🔊";font-size:.8em}.gc.say:after{content:""}
+.say:hover{color:var(--col)}
+.spk{border:0;background:var(--col);color:#fff;border-radius:50%;width:38px;height:38px;font-size:16px;cursor:pointer;margin:0 4px;vertical-align:middle}
+.btn{background:var(--col);color:#fff;border:0;border-radius:999px;padding:12px 24px;font:700 1em Poppins,sans-serif;cursor:pointer;margin:6px 6px 6px 0}
+.btn:hover,.spk:hover{filter:brightness(1.15)}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.box{background:#f5f3ff;border-radius:18px;padding:12px 16px;margin:12px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}
+th,td{padding:8px 10px;border-bottom:2px solid #eee;text-align:left}th{background:var(--col);color:#fff}
+.q{padding:10px 0;border-bottom:2px dashed #e6e1ff}
+fieldset.q{border:0;border-bottom:2px dashed #e6e1ff;margin:0;min-width:0}
+legend{font-weight:600;padding:0}
+input[type=text],textarea,select{font:inherit;color:inherit;border:3px solid #d9d4ff;border-radius:14px;padding:8px 12px;background:#fff;max-width:100%}
+input[type=text]{width:7em}input.wide{width:min(100%,22em)}
+input:focus,textarea:focus,select:focus{outline:0;border-color:var(--col)}
+textarea{width:100%;min-height:130px}
+.opt{display:inline-flex;gap:8px;align-items:center;border:2px solid #e3defc;border-radius:999px;padding:6px 12px;margin:4px 6px 4px 0;cursor:pointer}
+.opt:has(input:checked){border-color:var(--col);background:#f5f3ff}
+.opt input{accent-color:var(--col);width:20px;height:20px}
+.fb{font-size:1.2em;margin-left:8px}
+.msg,.msg2{font-weight:700;color:var(--col)}
+.fab{position:fixed;right:14px;bottom:calc(14px + env(safe-area-inset-bottom,0px));z-index:9;background:var(--ink);color:#fff;border:0;border-radius:999px;padding:12px 18px;font:600 15px Poppins,sans-serif;box-shadow:0 4px 14px #0004;cursor:pointer}
+ul,ol{padding-left:1.3em}li{margin:6px 0}
+</style></head>
+<body><div class="w">
+<header class="hero">
+<h1>The other day I… 💬</h1>
+<p>Rememorar experiencias significativas del pasado en una conversación</p>
+<span class="pill">♾️ Sin límite de tiempo</span><span class="pill">🌱 Nivel: desde cero</span><span class="pill">⭐ Puntos: <b id="sc">0 / 86</b></span>
+<p>🔊 Toca cualquier texto en inglés para escucharlo (inglés americano).</p>
+</header>
+<nav><a href="#s1">1 Verbos</a><a href="#s2">2 Pasados</a><a href="#s3">3 Did / didn't</a><a href="#s4">4 Conversar</a><a href="#s5">5 Listening</a><a href="#s6">6 Reading</a><a href="#s7">7 Dictado</a><a href="#s8">8 Writing</a><a href="#s9">9 Cierre</a></nav>
+<div class="box"><b>🎯 Al final de la clase podrás:</b>
+<ul><li>Usar verbos irregulares muy comunes en pasado (went, had, saw, ate…).</li><li>Decir qué no hiciste (<b>didn't</b>) y preguntar (<b>Did you…?</b>).</li><li>Contar una experiencia con <b>The other day I…</b></li><li>Reaccionar en una conversación (Really? Wow! That's great!).</li></ul></div>
+
+<section class="card" id="s1" style="--col:var(--v)">
+<h2><span class="n">1</span>Verbos irregulares muy comunes</h2>
+<p>Algunos verbos <b>no usan -ed</b> en pasado: hay que aprenderlos. Toca cada tarjeta y <b>repite en voz alta</b>.</p>
+<div class="grid" id="gr"></div>
+<h3>✍️ Práctica: ¿qué significa?</h3><p>Elige el significado correcto en español.</p><div id="pq"></div>
+<button class="btn" data-chk="s1">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s2" style="--col:var(--p)">
+<h2><span class="n">2</span>El pasado de los verbos irregulares</h2>
+<div class="box">Igual que con los verbos regulares, el pasado es <b>igual para todas las personas</b>: <span class="say" data-t="I went to the beach.">I went to the beach.</span> / <span class="say" data-t="She went to the beach.">She went to the beach.</span><br>
+Recuerda: <b>was / were</b> (de <i>to be</i>) también son irregulares.</div>
+<h3>✍️ Práctica</h3><p>Elige el pasado correcto.</p><div id="q2"></div>
+<button class="btn" data-chk="s2">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s3" style="--col:var(--c)">
+<h2><span class="n">3</span>Negativo y preguntas: didn't y did</h2>
+<div class="box">❌ Negativo: <b>didn't + verbo base</b> → <span class="say" data-t="I didn't go to school.">I didn't go to school.</span> (No fui al colegio)<br>
+❓ Pregunta: <b>Did + sujeto + verbo base</b> → <span class="say" data-t="Did you see Tom?">Did you see Tom?</span> → <span class="say" data-t="Yes, I did.">Yes, I did.</span> / <span class="say" data-t="No, I didn't.">No, I didn't.</span><br>
+❓ Con palabra de pregunta: <span class="say" data-t="What did you do?">What did you do?</span> · <span class="say" data-t="Where did you go?">Where did you go?</span><br>
+⚠️ Con <b>did / didn't</b> el verbo vuelve a su forma base: <i>Did you go?</i> (no “Did you went”).</div>
+<h3>✍️ Práctica</h3><p>Elige la opción correcta. En el audio, la palabra que falta suena como “blank”.</p><div id="q3"></div>
+<button class="btn" data-chk="s3">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s4" style="--col:var(--g)">
+<h2><span class="n">4</span>Conversar sobre experiencias</h2>
+<p>Para empezar una historia: <span class="say" data-t="The other day I went to the beach.">The other day I went to the beach.</span> (El otro día fui a la playa). Otras expresiones: <span class="say" data-t="last weekend">last weekend</span> (el fin de semana pasado) · <span class="say" data-t="last summer">last summer</span> (el verano pasado) · <span class="say" data-t="a long time ago">a long time ago</span> (hace mucho tiempo).</p>
+<div class="box">💬 Para reaccionar: <span class="say" data-t="Really?">Really?</span> (¿En serio?) · <span class="say" data-t="Wow!">Wow!</span> · <span class="say" data-t="That's great!">That's great!</span> (¡Qué bueno!) · <span class="say" data-t="That's terrible!">That's terrible!</span> (¡Qué terrible!) · <span class="say" data-t="Did you have a good time?">Did you have a good time?</span> (¿Lo pasaste bien?)</div>
+<h3>✍️ Práctica</h3><p>Elige la mejor opción.</p><div id="q4"></div>
+<button class="btn" data-chk="s4">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s5" style="--col:var(--o)">
+<h2><span class="n">5</span>Listening 🎧</h2>
+<p>Escucha la conversación entre <b>Mark</b> y <b>Lucy</b> sobre su fin de semana. Primero intenta solo con tus oídos 👂 y, si lo necesitas, usa “Mostrar transcripción”. Puedes escucharla todas las veces que quieras (también con voz lenta 🐢) y luego responde.</p>
+<button class="btn" id="play">▶ Escuchar la conversación</button><button class="btn" id="tbtn">📄 Mostrar transcripción</button><div class="box" id="tr" hidden></div>
+<div id="lq"></div>
+<button class="btn" data-chk="s5">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s6" style="--col:var(--v)">
+<h2><span class="n">6</span>Reading 📖</h2>
+<p>Lee el texto. Toca cualquier línea para escucharla.</p>
+<div class="box" id="rd"></div>
+<button class="btn" id="rall">▶ Escuchar todo el texto</button>
+<div class="box">📚 <b>Vocabulario:</b> <span class="say" data-t="old friend">old friend</span> = viejo amigo · <span class="say" data-t="juice">juice</span> = jugo · <span class="say" data-t="a lot of">a lot of</span> = muchos/as · <span class="say" data-t="gift">gift</span> = regalo · <span class="say" data-t="hat">hat</span> = sombrero · <span class="say" data-t="mountains">mountains</span> = montañas</div>
+<p>¿Verdadero o falso?</p>
+<div id="rq"></div>
+<button class="btn" data-chk="s6">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s7" style="--col:var(--p)">
+<h2><span class="n">7</span>Dictado ✏️</h2>
+<p>Toca 🔊, escucha y escribe <b>exactamente</b> lo que oyes. Las mayúsculas y los signos no importan; la ortografía sí. Escribe <b>didn't</b> con apóstrofo (').</p>
+<div id="dq"></div>
+<button class="btn" data-chk="s7">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s8" style="--col:var(--c)">
+<h2><span class="n">8</span>Writing 📝</h2>
+<h3>Parte A: completa la oración</h3>
+<p>Escribe el verbo en pasado o la palabra que falta. Si necesitas <b>didn't</b>, escríbelo con apóstrofo ('). En el audio, la palabra que falta suena como “blank”.</p>
+<div id="gq"></div>
+<button class="btn" data-chk="s8">✔ Verificar respuestas</button><p class="msg" aria-live="polite"></p>
+<h3>Parte B: cuenta una experiencia</h3>
+<p>Escribe 5 o 6 oraciones en inglés sobre algo que te pasó. Debe incluir: <b>1)</b> una expresión de tiempo (The other day, last weekend, two days ago…), <b>2)</b> al menos dos verbos en pasado, <b>3)</b> una oración con <b>didn't</b> y <b>4)</b> una pregunta con <b>Did you…?</b></p>
+<textarea id="wt" aria-label="Tu texto en inglés" placeholder="Escribe aquí…" autocapitalize="sentences" spellcheck="false"></textarea>
+<button class="btn" id="wchk">✔ Verificar mi texto</button><button class="spk" id="wspk" aria-label="Escuchar mi texto" title="Escuchar mi texto">🔊</button>
+<ul id="wl"></ul><p class="msg2" id="wm" aria-live="polite"></p>
+</section>
+
+<section class="card" id="s9" style="--col:var(--g)">
+<h2><span class="n">9</span>Cierre y reto oral 🎤</h2>
+<p><b>Hoy aprendiste:</b> verbos irregulares en pasado, <b>didn't</b> y <b>Did you…?</b>, y expresiones para conversar sobre experiencias.</p>
+<p><b>Reto oral:</b> en voz alta, frente al espejo o con un amigo, cuenta una experiencia reciente y marca cada punto.</p>
+<label class="opt"><input type="checkbox"> Empecé con “The other day I…”</label>
+<label class="opt"><input type="checkbox"> Usé dos verbos irregulares</label>
+<label class="opt"><input type="checkbox"> Pregunté “Did you have a good time?”</label>
+<p>Tu puntaje: <b id="sc2">0 / 86</b></p>
+<p class="say" data-t="Great job! See you in the next class!" style="font-weight:800;font-size:1.3em">Great job! See you in the next class! 👋</p>
+</section>
+</div>
+<button class="fab" id="slow">🐢 Voz lenta: no</button>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],R=s=>[...s].reverse().join('');
+const N=s=>s.toLowerCase().replace(/[’`]/g,"'").replace(/[.,!?¿¡]/g,'').replace(/\b(i|you|we|they|he|she)'(m|re|s)\b/g,(m,a,b)=>a+' '+(b=='m'?'am':b=='re'?'are':'is')).replace(/\s+/g,' ').trim();
+const ss=window.speechSynthesis;let slow=false,V=[];
+const lv=()=>{V=ss?ss.getVoices():[]};if(ss){lv();ss.onvoiceschanged=lv}
+function speak(items){
+ if(!ss){alert('Tu navegador no admite audio. Prueba con Chrome, Edge o Safari.');return}
+ ss.cancel();
+ const us=V.filter(x=>x.lang.replace('_','-')=='en-US');
+ const v=us.find(x=>/Google|Samantha|Natural|Aria|Jenny/.test(x.name))||us[0];
+ items.forEach(([t,p])=>{const u=new SpeechSynthesisUtterance(t);u.lang='en-US';if(v)u.voice=v;u.rate=slow?.6:.9;u.pitch=p||1;ss.speak(u)});
+}
+const sp=t=>`<button class="spk" data-t="${t}" aria-label="Escuchar en inglés" title="Escuchar">🔊</button>`;
+const sc={},TOT=86;
+const upd=()=>{const s=Object.values(sc).reduce((a,b)=>a+b,0)+' / '+TOT;$('#sc').textContent=s;$('#sc2').textContent=s};
+document.addEventListener('click',e=>{
+ const b=e.target.closest('[data-t],[data-r]');
+ if(b){e.preventDefault();speak([[b.dataset.r?R(b.dataset.r):b.dataset.t,+b.dataset.p||1]])}
+});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.matches('.say'))e.target.click()});
+$('#slow').onclick=e=>{slow=!slow;e.target.textContent='🐢 Voz lenta: '+(slow?'sí':'no')};
+
+/* generador de preguntas de opción múltiple */
+const mc=(id,qs,os)=>qs.map((x,i)=>`<fieldset class="q" data-a="${x.a}"><legend>${i+1}. ${x.q}${x.t?sp(x.t):''}</legend>${x.o.map((o,j)=>`<label class="opt"><input type="radio" name="${id}${i}" value="${j}"><span>${o}</span>${os?sp(o):''}</label>`).join('')}<span class="fb"></span></fieldset>`).join('');
+
+/* verificación */
+function ok(q){
+ const a=q.dataset.a,t=$('input[type=text]',q),r=$('input[type=radio]:checked',q),s=$('select',q);
+ if(t)return N(t.value)==N(R(a));
+ const v=r?r.value:s?s.value:'';
+ return v!==''&&(+v+3)*7==a;
+}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-chk]');if(!c)return;
+ const s=$('#'+c.dataset.chk),qs=$$('.q',s);let n=0;
+ qs.forEach(q=>{const g=ok(q);if(g)n++;$('.fb',q).textContent=g?'✅':'❌'});
+ sc[s.id]=n;upd();
+ $('.msg',s).textContent=n==qs.length?`🎉 ¡Perfecto! ${n}/${qs.length}`:`${n}/${qs.length} correctas. Revisa las ❌, vuelve a escuchar o leer y inténtalo otra vez.`;
+});
+
+/* contenido */
+const mk=(id,pre,a,nt)=>{$(id).innerHTML=mc(pre,a.map(([q,o,k])=>({q,t:(nt||q.includes('¿'))?'':q.replace('___','blank'),o,a:(k+3)*7})),true)};
+const PR=[["go","ir","🚶","went"],["have","tener","🤲","had"],["see","ver","👀","saw"],["eat","comer","🍕","ate"],["buy","comprar","🛍️","bought"],["meet","conocer / encontrarse","🤝","met"],["take","tomar / llevar","📸","took"],["come","venir","🏃","came"],["make","hacer","🛠️","made"],["drink","beber","🥤","drank"],["write","escribir","✍️","wrote"],["get","obtener / conseguir","🎁","got"]];
+$('#gr').innerHTML=PR.map(([b,s,i,p])=>`<div class="gc say" data-t="${b}. ${p}" role="button" tabindex="0"><div class="em">${i}</div><b>${b} → ${p}</b><small>${s}</small></div>`).join('');
+const ES=PR.map(g=>g[1]),L=ES.length;
+$('#pq').innerHTML=mc('p',PR.map(([e],i)=>{const o=[ES[i],ES[(i+3)%L],ES[(i+6)%L]],k=i%3;[o[0],o[k]]=[o[k],o[0]];return{q:'¿Qué significa “'+e+'”?',t:e,o,a:(k+3)*7}}));
+$('#q2').innerHTML=mc('a',[["go",['goed','went','gone'],1],["have",['had','haved','hadded'],0],["see",['seed','saw','sawed'],1],["eat",['ate','eated','eat'],0],["buy",['buyed','bought','boughted'],1],["meet",['meeted','met','meat'],1],["take",['took','taked','taken'],0],["come",['comed','came','cames'],1],["make",['made','maked','maden'],0],["write",['writed','wrote','written'],1]].map(([b,o,k])=>({q:'¿Cuál es el pasado de “'+b+'”?',t:b,o,a:(k+3)*7})),true);
+mk('#q3','h',[["I ___ go to school yesterday.",["don't","didn't","wasn't"],1],["She ___ buy a car.",["not","doesn't","didn't"],2],["___ you eat pizza last night?",['Did','Do','Were'],0],["Did you see Tom?",["Yes, I saw.","Yes, I did.","Yes, I do."],1],["Did she go to Chile?",["No, she wasn't.","No, she didn't.","No, she don't."],1],["What did you do yesterday?",["I went to the park.","I go to the park.","I'm a student."],0],["Where did you go last summer?",["I can swim.","I went to Sydney.","I'm tired."],1],["He didn't ___ breakfast.",['had','have','has'],1],["Did they ___ a good time?",['have','had','having'],0],["I didn't ___ the movie.",['saw','seen','see'],2]]);
+mk('#q4','c',[["I went to Sydney last summer.",["I'm a teacher.","Really? Tell me more!","Goodbye."],1],["___ I saw a famous singer!",['Tomorrow','The other day','Never'],1],["I bought a new phone.",["Nice! Do you like it?","I'm from Chile.","Nice to meet you."],0],["I lost my keys.",["That's great!","See you later!","That's terrible!"],2],["I met my favorite actor!",["I'm sorry.","I'm tired.","Wow! That's amazing!"],2],["Did you have a good time?",["Yes, I did. It was great!","Yes, I do.","No, I can't."],0],["¿Cuál significa «el otro día»?",['yesterday','the other day','last year'],1],["¿Cuál significa «hace mucho tiempo»?",['two days ago','last week','a long time ago'],2],["We went to the beach ___ summer.",['yesterday','ago','last'],2],["I saw him two days ___.",['last','ago','yesterday'],1]]);
+
+/* Listening (guion invertido) */
+const D=[[.75,"?dnekeew tsal od uoy did tahW !ycuL ,iH"],[1.25,"!regnis suomaf a tem I dna ogaitnaS ot tnew I"],[.75,"?otohp a ekat uoy diD !woW ?yllaeR"],[1.25,"!sotohp net koot I .did I ,seY"],[.75,"?emit doog a evah uoy diD"],[1.25,"?kraM ,uoy dnA !taerg saw tI .did I ,seY"],[.75,".emoh ta deyats I .ogaitnaS ot og t'ndid I"],[1.25,"!KO s'taht ,hO"]];
+$('#play').onclick=()=>speak(D.map(([p,r])=>[R(r),p]));
+$('#tbtn').onclick=()=>{const t=$('#tr');t.hidden=!t.hidden;$('#tbtn').textContent=t.hidden?'📄 Mostrar transcripción':'🙈 Ocultar transcripción';if(!t.hidden)t.innerHTML=D.map(([p,r])=>{const l=R(r);return `<p class="say" tabindex="0" role="button" data-t="${l}" data-p="${p}" style="margin:4px 0"><b>${p<1?'Mark':'Lucy'}:</b> ${l}</p>`}).join('')};
+const YM=["Yes, he did.","No, he didn't."],YL=["Yes, she did.","No, she didn't."];
+mk('#lq','l',[["¿Cómo se llama el hombre?",['Mark','Mike','Max'],0],["¿Cómo se llama la mujer?",['Lily','Lucy','Laura'],1],["¿Adónde fue Lucy?",['Sydney','Santiago','Temuco'],1],["¿A quién conoció Lucy?",['a famous actor','a famous singer','a teacher'],1],["¿Qué hizo Lucy?",['took ten photos','bought a gift','ate pizza'],0],["¿Lo pasó bien Lucy?",YL,0],["¿Fue Mark a Santiago?",YM,1],["¿Qué hizo Mark?",['stayed at home','went to Sydney','met a singer'],0],["¿Cuándo fue el viaje?",['last year','last weekend','yesterday'],1],["¿Cómo estuvo para Lucy?",['bad','great','tired'],1]],true);
+
+/* Reading */
+const RD=["The other day I went to the beach.","I met my old friend, Tom.","We ate pizza and we drank juice.","Then we took a lot of photos.","I bought a gift for my mother.","I didn't buy a hat.","We had a great time!","Did you have a good weekend?"];
+$('#rd').innerHTML=RD.map(l=>`<p class="say" data-t="${l}" style="margin:4px 0;font-size:1.1em">${l}</p>`).join('');
+$('#rall').onclick=()=>speak(RD.map(t=>[t,1]));
+const VF=['Verdadero','Falso'];
+$('#rq').innerHTML=mc('r',[["Sara went to the beach.",0],["Sara met her old friend, Tom.",0],["Sara and Tom ate pizza.",0],["They drank coffee.",1],["They took a lot of photos.",0],["Sara bought a gift for her mother.",0],["Sara bought a hat.",1],["Sara didn't have a good time.",1],["Sara went to the mountains.",1],["Sara met a new teacher.",1]].map(([q,k])=>({q,t:q,o:VF,a:(k+3)*7})));
+
+/* Dictado (invertido) */
+const DT=[".hcaeb eht ot tnew I",".rotca suomaf a tem ehS",".azzip eta eW",".tfig a thguob yehT",".sotohp net koot eH",".loohcs ot og t'ndid I","?emit doog a evah uoy diD","?od uoy did tahW","?og uoy did erehW",".moT was I yad rehto ehT"];
+$('#dq').innerHTML=DT.map((a,i)=>`<div class="q" data-a="${a}"><b>${i+1}.</b> <button class="spk" data-r="${a}" aria-label="Escuchar dictado ${i+1}" title="Escuchar">🔊</button> <input type="text" class="wide" placeholder="Escribe lo que oyes…" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Dictado ${i+1}"><span class="fb"></span></div>`).join('');
+
+/* Writing A */
+const GP=[["Last weekend I ___ (go) to Santiago.","tnew"],["She ___ (have) a great time.","dah"],["We ___ (see) a movie yesterday.","was"],["He ___ (eat) pizza last night.","eta"],["They ___ (buy) a gift.","thguob"],["I ___ (meet) a famous singer.","tem"],["She ___ (take) ten photos.","koot"],["I ___ go to school yesterday. I stayed at home.","t'ndid"],["___ you have a good time?","did"],["They ___ (come) to my house.","emac"]];
+$('#gq').innerHTML=GP.map(([s,a],i)=>`<div class="q" data-a="${a}">${i+1}. ${s.split('___').join('<input type="text" size="4" style="width:7em" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Palabra que falta '+(i+1)+'">')}${sp(s.replace('___','blank'))}<span class="fb"></span></div>`).join('');
+
+/* Writing B */
+const PV=/\b(\w{2,}ed|went|had|saw|ate|bought|met|took|came|made|drank|wrote|got)\b/gi;
+const W=[["Una expresión de tiempo (The other day, last weekend, two days ago…)",t=>/\b(the other day|last (weekend|night|week|month|summer|year)|yesterday|a long time ago|\w+ (days?|weeks?|months?|years?) ago)\b/i.test(t)],["Al menos dos verbos en pasado",t=>(t.match(PV)||[]).length>=2],["Una oración con didn't",t=>/\bdidn't\s+\w+/i.test(t)],["Una pregunta con Did you…?",t=>/\bdid (you|he|she|they|we)\s+[^?]+\?/i.test(t)]];
+$('#wchk').onclick=()=>{
+ const t=$('#wt').value.replace(/[’`]/g,"'");let n=0;
+ $('#wl').innerHTML=W.map(([l,f])=>{const g=f(t);if(g)n++;return `<li>${g?'✅':'❌'} ${l}</li>`}).join('');
+ sc.w=n;upd();
+ $('#wm').textContent=n==4?'🎉 ¡Excelente texto!':'Te faltan elementos. Corrige tu texto y verifica de nuevo.';
+};
+$('#wspk').onclick=()=>{const t=$('#wt').value.trim();if(t)speak([[t,1]])};
+$$('.say').forEach(x=>{x.tabIndex=0;x.setAttribute('role','button')});
+
+</script>
+</body></html>
